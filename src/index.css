@@ -1,0 +1,311 @@
+@import "bootstrap/dist/css/bootstrap.min.css";
+@import "tailwindcss";
+
+:root {
+  --polo-navy: #071426;
+  --polo-black: #080b12;
+  --polo-graphite: #171e2b;
+  --polo-graphite-light: #1e2838;
+  --polo-gold: #d6ad58;
+  --polo-champagne: #f2d49a;
+  --polo-blue: #3478f6;
+  --polo-ice: #8bc8ff;
+  --polo-platinum: #d8dfea;
+  --polo-white: #ffffff;
+  --polo-border: rgba(216, 223, 234, 0.12);
+  --polo-border-gold: rgba(214, 173, 88, 0.34);
+
+  /* Bootstrap 5.3 dark luxury overrides */
+  --bs-body-bg: #080b12;
+  --bs-body-color: #d8dfea;
+  --bs-emphasis-color: #ffffff;
+  --bs-secondary-color: #9ba8bd;
+  --bs-border-color: rgba(216, 223, 234, 0.12);
+  --bs-primary: #3478f6;
+  --bs-warning: #d6ad58;
+  --bs-link-color: #8bc8ff;
+  --bs-link-hover-color: #f2d49a;
+  --bs-font-sans-serif: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  --bs-font-monospace: 'IBM Plex Mono', monospace;
+}
+
+html,
+body {
+  background-color: var(--polo-black);
+  color: var(--polo-platinum);
+  font-family: 'Plus Jakarta Sans', system-ui, -apple-system, sans-serif;
+  letter-spacing: 0.008em;
+  overflow-x: hidden;
+  -webkit-font-smoothing: antialiased;
+}
+
+.font-editorial {
+  font-family: 'Cormorant Garamond', Georgia, serif;
+}
+
+.font-mono-tabular {
+  font-family: 'IBM Plex Mono', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+h1,
+h2,
+h3,
+h4,
+h5 {
+  color: var(--polo-white);
+  text-wrap: balance;
+}
+
+/* 3D Beveled Enterprise Panels & Recessed Surfaces */
+.polo-bevel-panel {
+  background: linear-gradient(155deg, rgba(26, 35, 50, 0.94) 0%, rgba(11, 18, 30, 0.98) 100%);
+  border: 1px solid rgba(216, 223, 234, 0.14);
+  border-top-color: rgba(242, 212, 154, 0.28);
+  border-left-color: rgba(216, 223, 234, 0.18);
+  border-radius: 14px;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.08),
+    inset 0 -1px 0 rgba(0, 0, 0, 0.55),
+    0 18px 40px -18px rgba(0, 0, 0, 0.78);
+  transition: transform 180ms cubic-bezier(0.16, 1, 0.3, 1), border-color 180ms ease;
+}
+
+.polo-bevel-interactive:hover {
+  transform: translateY(-2px);
+  border-color: rgba(214, 173, 88, 0.45);
+}
+
+.polo-recessed {
+  background: linear-gradient(180deg, rgba(6, 10, 18, 0.92) 0%, rgba(13, 20, 34, 0.88) 100%);
+  border: 1px solid rgba(216, 223, 234, 0.09);
+  border-radius: 10px;
+  box-shadow:
+    inset 0 2px 8px rgba(0, 0, 0, 0.65),
+    0 1px 0 rgba(255, 255, 255, 0.04);
+}
+
+.polo-gold-frame {
+  position: relative;
+  background: linear-gradient(160deg, rgba(23, 30, 43, 0.96) 0%, rgba(7, 20, 38, 0.98) 100%);
+  border: 1px solid rgba(214, 173, 88, 0.42);
+  border-radius: 16px;
+  box-shadow:
+    inset 0 1px 0 rgba(242, 212, 154, 0.32),
+    0 24px 50px -20px rgba(0, 0, 0, 0.85),
+    0 0 36px -16px rgba(214, 173, 88, 0.22);
+}
+
+.polo-text-gold {
+  background: linear-gradient(120deg, #f2d49a 0%, #d6ad58 55%, #f5dfb2 100%);
+  -webkit-background-clip: text;
+  background-clip: text;
+  color: transparent;
+}
+
+.polo-bg-grid {
+  background-image:
+    linear-gradient(rgba(139, 200, 255, 0.04) 1px, transparent 1px),
+    linear-gradient(90deg, rgba(139, 200, 255, 0.04) 1px, transparent 1px);
+  background-size: 48px 48px;
+}
+
+.polo-section-navy {
+  background: radial-gradient(circle at 80% 0%, rgba(52, 120, 246, 0.12), transparent 55%),
+    linear-gradient(180deg, #071426 0%, #080b12 100%);
+}
+
+/* Primary & Secondary Enterprise Buttons */
+.btn-polo-gold {
+  background: linear-gradient(135deg, #e7c478 0%, #d6ad58 52%, #b98c37 100%);
+  color: #071426 !important;
+  font-weight: 700;
+  border: 1px solid rgba(242, 212, 154, 0.75);
+  border-radius: 8px;
+  padding: 0.65rem 1.35rem;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.45),
+    0 10px 24px -10px rgba(214, 173, 88, 0.55);
+  transition: transform 160ms ease, filter 160ms ease;
+  white-space: nowrap;
+}
+
+.btn-polo-gold:hover,
+.btn-polo-gold:focus-visible {
+  filter: brightness(1.06);
+  transform: translateY(-1px);
+  color: #071426 !important;
+}
+
+.btn-polo-blue {
+  background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+  color: #ffffff !important;
+  font-weight: 600;
+  border: 1px solid rgba(139, 200, 255, 0.45);
+  border-radius: 8px;
+  padding: 0.65rem 1.35rem;
+  box-shadow:
+    inset 0 1px 0 rgba(255, 255, 255, 0.25),
+    0 10px 24px -10px rgba(52, 120, 246, 0.5);
+  transition: transform 160ms ease, filter 160ms ease;
+  white-space: nowrap;
+}
+
+.btn-polo-blue:hover,
+.btn-polo-blue:focus-visible {
+  filter: brightness(1.08);
+  transform: translateY(-1px);
+  color: #ffffff !important;
+}
+
+.btn-polo-outline {
+  background: rgba(23, 30, 43, 0.72);
+  color: #f2d49a !important;
+  font-weight: 600;
+  border: 1px solid rgba(214, 173, 88, 0.45);
+  border-radius: 8px;
+  padding: 0.65rem 1.35rem;
+  transition: background-color 160ms ease, border-color 160ms ease;
+  white-space: nowrap;
+}
+
+.btn-polo-outline:hover,
+.btn-polo-outline:focus-visible {
+  background: rgba(214, 173, 88, 0.14);
+  border-color: #f2d49a;
+  color: #ffffff !important;
+}
+
+/* Bootstrap Form, Table, Accordion & Nav Refinements */
+.form-control,
+.form-select {
+  background-color: #0c1322;
+  border: 1px solid rgba(216, 223, 234, 0.18);
+  color: #ffffff;
+  border-radius: 8px;
+  padding: 0.625rem 0.9rem;
+}
+
+.form-control:focus,
+.form-select:focus {
+  background-color: #0f182a;
+  color: #ffffff;
+  border-color: #d6ad58;
+  box-shadow: 0 0 0 3px rgba(214, 173, 88, 0.22);
+}
+
+.form-control::placeholder {
+  color: #7c8aa3;
+}
+
+.form-label {
+  color: #d8dfea;
+  font-size: 0.875rem;
+  font-weight: 500;
+}
+
+.table {
+  --bs-table-bg: transparent;
+  --bs-table-color: #d8dfea;
+  --bs-table-border-color: rgba(216, 223, 234, 0.1);
+  --bs-table-hover-bg: rgba(52, 120, 246, 0.08);
+  --bs-table-hover-color: #ffffff;
+}
+
+.table thead th {
+  color: #9ba8bd;
+  font-size: 0.78rem;
+  font-weight: 600;
+  letter-spacing: 0.04em;
+  border-bottom-color: rgba(214, 173, 88, 0.24);
+  padding-top: 0.8rem;
+  padding-bottom: 0.8rem;
+}
+
+.accordion-item {
+  background-color: rgba(15, 23, 38, 0.86);
+  border: 1px solid rgba(216, 223, 234, 0.12);
+  margin-bottom: 0.75rem;
+  border-radius: 10px !important;
+  overflow: hidden;
+}
+
+.accordion-button {
+  background-color: transparent;
+  color: #ffffff;
+  font-weight: 600;
+  box-shadow: none !important;
+}
+
+.accordion-button:not(.collapsed) {
+  background-color: rgba(214, 173, 88, 0.08);
+  color: #f2d49a;
+}
+
+.accordion-body {
+  color: #c4cfdf;
+  border-top: 1px solid rgba(216, 223, 234, 0.08);
+}
+
+.dropdown-menu {
+  background-color: #0e1626;
+  border: 1px solid rgba(214, 173, 88, 0.28);
+  border-radius: 12px;
+  box-shadow: 0 24px 48px rgba(0, 0, 0, 0.72);
+  padding: 0.5rem;
+}
+
+.dropdown-item {
+  color: #d8dfea;
+  border-radius: 7px;
+  padding: 0.5rem 0.85rem;
+  font-size: 0.9rem;
+}
+
+.dropdown-item:hover,
+.dropdown-item:focus {
+  background-color: rgba(52, 120, 246, 0.16);
+  color: #ffffff;
+}
+
+.polo-navbar {
+  background: rgba(8, 11, 18, 0.94);
+  border-bottom: 1px solid rgba(214, 173, 88, 0.2);
+}
+
+.polo-nav-link {
+  color: #d8dfea !important;
+  font-size: 0.9rem;
+  font-weight: 500;
+  white-space: nowrap;
+  padding: 0.45rem 0.65rem !important;
+  border-bottom: 2px solid transparent;
+  transition: color 150ms ease, border-color 150ms ease;
+}
+
+.polo-nav-link:hover,
+.polo-nav-link.active {
+  color: #f2d49a !important;
+  border-bottom-color: #d6ad58;
+}
+
+/* Focus accessibility */
+:focus-visible {
+  outline: 2px solid #8bc8ff;
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
